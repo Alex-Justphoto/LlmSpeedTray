@@ -2,6 +2,8 @@
 
 [English version](README.en.md)
 
+[Скачать установщик](https://github.com/Alex-Justphoto/LlmSpeedTray/releases/latest) · [Инструкция с картинками](https://github.com/Alex-Justphoto/LlmSpeedTray/releases/latest/download/LlmSpeedTray.html)
+
 Показывает скорость генерации токенов LM Studio в системном трее Windows.
 
 ## Как это работает
