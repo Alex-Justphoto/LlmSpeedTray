@@ -1,0 +1,22 @@
+# Сборка и артефакты
+*.exe
+*.pyc
+__pycache__/
+build/
+dist/
+*.spec
+
+# Личные данные и состояние запуска
+config.json
+running.pid
+debug.log
+
+# Рабочие папки
+release/stage/
+release/payload.zip
+release/SfxStub.exe
+
+# Системное
+Thumbs.db
+desktop.ini
+.DS_Store

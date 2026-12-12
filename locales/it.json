@@ -1,0 +1,44 @@
+{
+  "_meta": {
+    "language_name": "Italiano",
+    "language_code": "it"
+  },
+  "app_settings_title": "Impostazioni %s %s",
+  "menu_settings": "Impostazioni",
+  "menu_quit": "Chiudi",
+  "already_running": "Il programma è già in esecuzione — cerca la sua icona nella barra delle applicazioni.",
+
+  "label_server_url": "Indirizzo del server LM Studio:",
+  "label_log_dir": "Cartella dei log del server LM Studio:",
+  "button_browse": "Sfoglia...",
+  "hint_log_dir_example": "(in questa cartella ci sono file come 2026-12/2026-12-12.1.log)",
+  "check_api": "Interroga il server via API (GET /api/v0/models, sola lettura)",
+
+  "tip_api": "Cosa fa la casella:\n- Attiva: il programma richiede ogni 5 secondi l'elenco dei modelli al server (GET /api/v0/models). Dal risultato viene preso il nome del modello caricato e nel tooltip dell'icona compare la riga «Server: online».\n- Disattiva: nessuna richiesta al server (tranne la pressione di «Verifica server»). Velocità e nome del modello vengono dal log di LM Studio.\nIn entrambi i casi al modello non viene inviato nulla: nessun prompt, nessuna richiesta di generazione. Non influisce sulla velocità di generazione.",
+
+  "status_empty_url": "L'indirizzo del server è vuoto — non ancora salvato",
+  "status_saved_missing_dir": "Salvato. Attenzione: la cartella dei log non esiste",
+  "status_saved": "Salvato",
+  "status_checking": "Verifico %s ...",
+  "status_server_ok": "Il server risponde. Modello: %s",
+  "status_server_fail": "Il server non risponde (è normale se LM Studio è spento)",
+
+  "button_close": "Chiudi",
+  "button_check_server": "Verifica server",
+  "tip_check_server": "Una richiesta GET /api/v0/models all'indirizzo indicato sopra.\nMostra se il server risponde e quale modello è caricato.\nNon genera nulla e non influisce sulla velocità.",
+
+  "tooltip_language": "Lingua dell'interfaccia",
+
+  "tray_generating": "tg_3s (istantanea): %.1f t/s\ntg (media): %.1f t/s",
+  "tray_prompt": "Elaborazione del prompt: %.0f t/s",
+  "tray_not_found": "Log di LM Studio non trovato\nlog: %s",
+  "tray_no_log_value": "assente",
+  "tray_idle": "Inattivo",
+  "tray_tooltip": "%s\nModello: %s\nServer: %s",
+
+  "server_state_not_checked": "non verificato",
+  "server_state_online": "online",
+  "server_state_no_answer": "nessuna risposta",
+
+  "author": "Alexey Kleymenov. Kazan, RU"
+}
