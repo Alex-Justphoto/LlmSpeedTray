@@ -68,9 +68,13 @@ print("окно настроек:", settings_img.size)
 
 
 # ---------- 2. полоса из 4 состояний трея ----------
-def tray_strip():
-    states = [("gen", "42", "generating"), ("pp", "pp", "prompt processing"),
-              ("idle", "–", "idle"), ("off", "–", "log not found")]
+def tray_strip(lang="en"):
+    labels = {
+        "en": ["generating", "prompt processing", "idle", "log not found"],
+        "ru": ["генерация", "обработка", "простой", "лог не найден"],
+    }[lang]
+    states = [("gen", "42", labels[0]), ("pp", "pp", labels[1]),
+              ("idle", "–", labels[2]), ("off", "–", labels[3])]
     cell = 200
     W, H = cell * len(states), 210
     strip = Image.new("RGB", (W, H), (15, 23, 42))
@@ -134,4 +138,9 @@ print("hero:", hero_path, hero_img.size, "%.0f КБ" % (os.path.getsize(hero_pat
 
 strip_path = os.path.join(OUT, "tray-states.png")
 strip.save(strip_path, "PNG", optimize=True)
-print("полоса сохранена:", strip_path, "%.0f КБ" % (os.path.getsize(strip_path) / 1024))
+print("полоса EN:", strip_path, "%.0f КБ" % (os.path.getsize(strip_path) / 1024))
+
+strip_ru = tray_strip("ru")
+strip_ru_path = os.path.join(OUT, "tray-states-ru.png")
+strip_ru.save(strip_ru_path, "PNG", optimize=True)
+print("полоса RU:", strip_ru_path, "%.0f КБ" % (os.path.getsize(strip_ru_path) / 1024))

@@ -8,7 +8,7 @@ The program shows the current token generation speed as a number right on the
 system tray icon. No need to keep the LM Studio window open, switch between tabs
 or read logs — the speed is always visible, on top of any windows.
 
-![Tray states](https://github.com/Alex-Justphoto/LlmSpeedTray/releases/download/v1.0/tray-states.png)
+![Tray states](https://github.com/Alex-Justphoto/LlmSpeedTray/releases/download/v1.0/tray-states-en.png)
 
 ## Quick start
 

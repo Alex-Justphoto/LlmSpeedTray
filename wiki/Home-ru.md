@@ -12,7 +12,7 @@
 в системном трее. Не нужно держать открытым окно LM Studio, переключаться между
 вкладками или читать лог — скорость видна всегда, поверх любых окон.
 
-![Иконки состояний](https://github.com/Alex-Justphoto/LlmSpeedTray/releases/download/v1.0/tray-states.png)
+![Иконки состояний](https://github.com/Alex-Justphoto/LlmSpeedTray/releases/download/v1.0/tray-states-ru.png)
 
 ## Быстрый старт
 
