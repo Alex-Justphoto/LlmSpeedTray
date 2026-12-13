@@ -2,7 +2,7 @@
 
 [Русская версия](README.md)
 
-[Download installer](https://github.com/Alex-Justphoto/LlmSpeedTray/releases/latest) · [Illustrated guide](https://github.com/Alex-Justphoto/LlmSpeedTray/releases/latest/download/LlmSpeedTray.html)
+[Download installer](https://github.com/Alex-Justphoto/LlmSpeedTray/releases/latest) · [Documentation wiki](https://github.com/Alex-Justphoto/LlmSpeedTray/wiki) · [Illustrated guide](https://github.com/Alex-Justphoto/LlmSpeedTray/releases/latest/download/LlmSpeedTray.html)
 
 Shows LM Studio's token generation speed in the Windows system tray.
 
