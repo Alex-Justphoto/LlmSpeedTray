@@ -1,54 +1,57 @@
-# Значок в трее
+# Tray icon
 
-Значок меняется в зависимости от того, что сейчас делает модель.
+[Русский](Tray-Icon-ru)
 
-| Значок | Состояние | Что означает |
+The icon changes depending on what the model is doing.
+
+| Icon | State | Meaning |
 |---|---|---|
-| зелёный круг с числом | **генерация** | число = текущая скорость, токенов/с |
-| оранжевый `pp` | **обработка промпта** | модель читает ваш запрос, ответа ещё нет |
-| серый `–` | **простой** | генерации нет |
-| красный `–` | **лог не найден** | проверьте папку логов в настройках |
+| green circle with a number | **generating** | number = current speed, tokens/s |
+| orange `pp` | **prompt processing** | the model is reading your prompt, no reply yet |
+| grey `–` | **idle** | nothing is generating |
+| red `–` | **log not found** | check the log folder in Settings |
 
-## Цифра на значке
+## The number on the icon
 
-Показывается **моментная скорость** — за последние ~3 секунды. Она живая:
-скачет вместе с генерацией, поэтому по ней видно, как модель «дышит».
+It shows the **instant speed** — over the last ~3 seconds. It's alive: it jumps
+along with generation, so you can see the model "breathing".
 
-Если число меняется — модель работает. Если застыло и через несколько секунд
-значок стал серым — ответ закончился.
+If the number changes, the model is working. If it froze and the icon turned grey
+a few seconds later, the reply finished.
 
-## Подсказка
+## Tooltip
 
-Наведите курсор на значок — появится подробная информация:
+Hover over the icon for details:
 
 ```
-tg_3s (моментная): 33.5 t/s
-tg (средняя): 34.7 t/s
-Модель: qwen/qwen3.8-27b
-Сервер: не проверяется
+tg_3s (instant): 33.5 t/s
+tg (average): 34.7 t/s
+Model: qwen/qwen3.8-27b
+Server: not polled
 ```
 
-| Строка | Что означает |
+| Line | Meaning |
 |---|---|
-| `tg_3s` | скорость за последние ~3 секунды — то же число, что на значке |
-| `tg` | средняя скорость за весь текущий ответ |
-| `Модель` | имя загруженной модели |
-| `Сервер` | «на связи», «нет ответа» или «не проверяется» |
+| `tg_3s` | speed over the last ~3 seconds — the same number as on the icon |
+| `tg` | average speed over the whole current reply |
+| `Model` | the loaded model name |
+| `Server` | "online", "no response" or "not polled" |
 
-### Чем tg отличается от tg_3s
+### tg vs tg_3s
 
-- **`tg_3s`** — мгновенная: 47, 42, 38, 51… скачет, зато честно показывает,
-  что происходит прямо сейчас. Её и рисуем на значке.
-- **`tg`** — накопительная: плавно ползёт вверх по мере ответа, сглаживает рывки.
+- **`tg_3s`** — instant: 47, 42, 38, 51… it jumps, but it honestly shows what is
+  happening right now. That's what we draw on the icon.
+- **`tg`** — cumulative: it creeps up smoothly as the reply progresses and
+  smooths out the spikes.
 
-Если модель тормозит на длинном ответе, `tg` будет высокой ещё долго —
-её размазало по всему ответу. А `tg_3s` покажет просадку сразу.
+If the model slows down on a long reply, `tg` stays high for a long time because
+it is spread over the whole reply. `tg_3s` shows the dip immediately.
 
-## Почему цифра не показывается постоянно
+## Why the number isn't always there
 
-Когда генерации нет, показывать нечего — значок переходит в «простой».
-Это нормально: программа не притворяется, что что-то происходит.
+When nothing is generating there is nothing to show — the icon switches to
+"idle". That's normal: the program doesn't pretend something is happening.
 
 ---
 
-[← Установка](Installation) · [На главную](Home) · [Настройки →](Settings)
+[← Installation](Installation) · [Home](Home) · [Settings →](Settings)

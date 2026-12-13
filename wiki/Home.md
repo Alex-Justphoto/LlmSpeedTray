@@ -1,55 +1,53 @@
 # LlmSpeedTray
 
-**Скорость генерации токенов LM Studio — прямо в системном трее Windows.**
+[Русский](Home-ru)
 
-[![Версия](https://img.shields.io/badge/версия-1.0-blue)](https://github.com/Alex-Justphoto/LlmSpeedTray/releases/latest)
-[![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011-0078D6)](https://github.com/Alex-Justphoto/LlmSpeedTray/releases/latest)
-[![Языки](https://img.shields.io/badge/EN%20%C2%B7%20RU%20%C2%B7%20IT-lightgrey)](Languages)
+**LM Studio token generation speed — right in the Windows system tray.**
 
-Программа показывает текущую скорость генерации токенов цифрой прямо на значке
-в системном трее. Не нужно держать открытым окно LM Studio, переключаться между
-вкладками или читать лог — скорость видна всегда, поверх любых окон.
+The program shows the current token generation speed as a number right on the
+system tray icon. No need to keep the LM Studio window open, switch between tabs
+or read logs — the speed is always visible, on top of any windows.
 
-![Иконки состояний](https://github.com/Alex-Justphoto/LlmSpeedTray/releases/download/v1.0/tray-states.png)
+![Tray states](https://github.com/Alex-Justphoto/LlmSpeedTray/releases/download/v1.0/tray-states.png)
 
-## Быстрый старт
+## Quick start
 
-1. Скачайте **[LlmSpeedTray-Setup.exe](https://github.com/Alex-Justphoto/LlmSpeedTray/releases/latest/download/LlmSpeedTray-Setup.exe)**
-2. Запустите — рядом появится папка `LlmSpeedTray` с программой
-3. Запустите `LlmSpeedTray.exe` из неё
-4. Если LM Studio генерирует — на значке сразу будет цифра скорости
+1. Download **[LlmSpeedTray-Setup.exe](https://github.com/Alex-Justphoto/LlmSpeedTray/releases/latest/download/LlmSpeedTray-Setup.exe)**
+2. Run it — a `LlmSpeedTray` folder appears next to it with the program
+3. Launch `LlmSpeedTray.exe` from that folder
+4. If LM Studio is generating, the icon shows the speed immediately
 
-Устанавливать ничего не нужно, Python не требуется.
+Nothing to install, Python is not required.
 
-## Документация
+## Documentation
 
-| Страница | О чём |
+| Page | About |
 |---|---|
-| **[Установка](Installation)** | как поставить, автозапуск, первый запуск |
-| **[Значок в трее](Tray-Icon)** | что означает каждая иконка и цифра |
-| **[Настройки](Settings)** | адрес сервера, папка логов, галка API |
-| **[Языки](Languages)** | как переключить язык интерфейса |
-| **[Решение проблем](Troubleshooting)** | цифры нет, застыла, модель не та |
+| **[Installation](Installation)** | setup, autostart, first run |
+| **[Tray icon](Tray-Icon)** | what each icon and number means |
+| **[Settings](Settings)** | server address, log folder, API checkbox |
+| **[Languages](Languages)** | switching the interface language |
+| **[Troubleshooting](Troubleshooting)** | no number, frozen, wrong model |
 
-## Что показывает
+## What it shows
 
-- **скорость «здесь и сейчас»** — цифрой на значке
-- **среднюю скорость за ответ** — в подсказке при наведении
-- **имя загруженной модели**
-- **что происходит:** генерация, обработка промпта или простой
+- **speed right now** — as a number on the icon
+- **average speed for the reply** — in the hover tooltip
+- **the loaded model name**
+- **what is happening:** generating, processing the prompt, or idle
 
-## Чем не мешает
+## Why it doesn't get in the way
 
-- читает лог LM Studio, а не дёргает сервер
-- не отправляет промпты и не запускает генерацию
-- не занимает видеопамять
-- работает параллельно с любыми другими программами
+- reads the LM Studio log instead of hammering the server
+- sends no prompts and starts no generation
+- occupies no VRAM
+- runs alongside any other program
 
-## Требования
+## Requirements
 
-- Windows 10 или 11
-- LM Studio с включённым локальным сервером (по умолчанию `http://127.0.0.1:1234`)
+- Windows 10 or 11
+- LM Studio with the local server enabled (default `http://127.0.0.1:1234`)
 
 ---
 
-**Автор:** Alexey Kleymenov, Kazan, RU · [alexsheady@gmail.com](mailto:alexsheady@gmail.com)
+**Author:** Alexey Kleymenov, Kazan, RU · [alexsheady@gmail.com](mailto:alexsheady@gmail.com)

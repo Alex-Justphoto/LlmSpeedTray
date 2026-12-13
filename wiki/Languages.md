@@ -1,33 +1,34 @@
-# Языки
+# Languages
 
-Интерфейс переведён на три языка:
+[Русский](Languages-ru)
 
-| Язык | Код |
+The interface is translated into three languages:
+
+| Language | Code |
 |---|---|
-| English | `en` (по умолчанию) |
+| English | `en` (default) |
 | Русский | `ru` |
 | Italiano | `it` |
 
-## Как переключить
+## How to switch
 
-1. Правый клик по значку → **«Настройки»**
-2. В левом нижнем углу — кнопка с глобусом и названием текущего языка
-3. Нажмите на неё, выберите нужный язык из списка
+1. Right-click the icon → **Settings**
+2. In the bottom-left corner there is a globe button with the current language
+3. Click it and pick the language from the list
 
-Переключение происходит **сразу**, без перезапуска: окно настроек перерисовывается,
-меню трея и подсказки тоже меняют язык.
+The switch happens **immediately**, no restart: the settings window repaints,
+and the tray menu and tooltips change language too.
 
-Выбор запоминается в `config.json` — при следующем запуске интерфейс будет
-на том же языке.
+The choice is saved in `config.json` — the next launch keeps the same language.
 
-## Что переводится
+## What gets translated
 
-Весь интерфейс: окно настроек, подписи полей, кнопки, подсказки, меню трея,
-текст в подсказке значка.
+The whole interface: the settings window, field labels, buttons, tooltips, the
+tray menu and the tray icon tooltip text.
 
-Имя автора тоже локализовано: на русском — кириллицей, на английском
-и итальянском — латиницей.
+The author name is localised as well: Cyrillic on Russian, Latin on English and
+Italian.
 
 ---
 
-[← Настройки](Settings) · [На главную](Home) · [Решение проблем →](Troubleshooting)
+[← Settings](Settings) · [Home](Home) · [Troubleshooting →](Troubleshooting)

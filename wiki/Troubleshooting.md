@@ -1,70 +1,72 @@
-# Решение проблем
+# Troubleshooting
 
-## На значке «–», цифры нет
+[Русский](Troubleshooting-ru)
 
-Два варианта:
+## The icon shows "–", no number
 
-- **Серый значок** — модель сейчас ничего не генерирует. Это нормально.
-  Начните ответ в LM Studio — цифры пойдут.
-- **Красный значок** — не найдена папка с логами. Правый клик → «Настройки» →
-  проверьте поле «Папка серверных логов». Оно должно указывать на
-  `.lmstudio\apps\bionic\server-logs` внутри вашего профиля.
+Two possibilities:
 
-## Цифра застыла и не меняется
+- **Grey icon** — the model is not generating anything right now. That's normal.
+  Start a reply in LM Studio and the numbers appear.
+- **Red icon** — the log folder was not found. Right-click → Settings → check the
+  "LM Studio server log folder" field. It should point to
+  `.lmstudio\apps\bionic\server-logs` inside your profile.
 
-Генерация закончилась. Через несколько секунд после последнего токена значок
-переходит в «простой». Начните новый ответ — цифры пойдут снова.
+## The number froze and doesn't change
 
-Если ответ идёт, а цифра стоит — проверьте, что LM Studio действительно
-использует ту папку логов, что указана в настройках. Можно открыть последний
-файл `.log` в этой папке и посмотреть, растёт ли он во время генерации.
+Generation finished. A few seconds after the last token the icon switches to
+"idle". Start a new reply and the numbers come back.
 
-## Показывает «Модель: —»
+If a reply is running but the number is stuck, check that LM Studio really uses
+the log folder you configured. Open the newest `.log` file in that folder and see
+whether it grows during generation.
 
-С момента запуска программы не было ни одного ответа модели, поэтому имя
-ещё не встречалось в логе. Как только LM Studio что-нибудь сгенерирует,
-имя появится.
+## It shows "Model: —"
 
-Либо включите галку «Проверять сервер по API» — тогда имя берётся напрямую
-с сервера, без ожидания генерации.
+There has not been a single model reply since the program started, so the name
+has not appeared in the log yet. As soon as LM Studio generates something, the
+name shows up.
 
-## Показывает не ту модель
+Alternatively, enable "Poll the server via API" — then the name comes straight
+from the server without waiting for generation.
 
-Имя берётся из лога в момент, когда модель начала или закончила ответ.
-Если вы переключили модель в LM Studio, но ещё ничего не генерировали,
-программа может показывать прежнюю. После первого ответа новой модели
-имя обновится.
+## It shows the wrong model
 
-## «Программа уже запущена»
+The name is taken from the log at the moment a model starts or finishes a reply.
+If you switched models in LM Studio but have not generated anything yet, the
+program may still show the previous one. After the first reply from the new model
+the name updates.
 
-Значок уже висит в трее. Посмотрите в области уведомлений — возможно, он скрыт
-под стрелкой `^`. Второй экземпляр намеренно не запускается, чтобы в трее
-не было двух иконок.
+## "The program is already running"
 
-## Windows не даёт запустить установщик
+The icon is already in the tray. Look in the notification area — it may be hidden
+under the `^` arrow. A second instance deliberately does not start so the tray
+never holds two icons.
 
-Появляется «Windows защитила ваш компьютер» — это SmartScreen, файл не подписан
-цифровой подписью. Нажмите **«Подробнее»** → **«Выполнить в любом случае»**.
+## Windows won't let me run the installer
 
-## Антивирус ругается на exe
+"Windows protected your PC" appears — that's SmartScreen, the file is not
+code-signed. Click **More info** → **Run anyway**.
 
-Программа собрана PyInstaller, а этот упаковщик иногда ложно срабатывает
-в антивирусах. Исходный код открыт — можно собрать самому из исходников
-(см. `build.cmd` в репозитории).
+## My antivirus flags the exe
 
-## Влияет ли на скорость генерации
+The program is built with PyInstaller, and that packer occasionally triggers
+false positives. The source is open — you can build it yourself from the sources
+(see `build.cmd` in the repository).
 
-Нет. Программа только читает файл лога, причём с того места, где остановилась,
-а не перечитывает целиком. Видеопамять не занимает, модель не нагружает.
+## Does it affect generation speed
 
-Запросы к API (если включена галка) — это чтение списка моделей, они тоже
-не занимают VRAM и не запускают генерацию.
+No. The program only reads the log file, and from where it left off rather than
+re-reading the whole thing. It uses no VRAM and does not load the model.
 
-## Программа работает, если LM Studio не запущен?
+API requests (when the checkbox is on) read the model list; they also use no VRAM
+and start no generation.
 
-Да, запустится — но значок будет красным: лога нет, читать нечего. Как только
-LM Studio стартует и начнёт писать лог, значок оживёт сам.
+## Does it work when LM Studio isn't running?
+
+Yes, it starts — but the icon will be red: there is no log to read. As soon as
+LM Studio starts and begins writing the log, the icon comes alive on its own.
 
 ---
 
-[← Языки](Languages) · [На главную](Home)
+[← Languages](Languages) · [Home](Home)

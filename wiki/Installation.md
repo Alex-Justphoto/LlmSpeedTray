@@ -1,22 +1,25 @@
-# Установка
+# Installation
 
-## Что нужно
+[Русский](Installation-ru)
 
-- Windows 10 или 11
-- LM Studio с запущенным локальным сервером
+## What you need
 
-Python и другие программы устанавливать не нужно — всё уже внутри.
+- Windows 10 or 11
+- LM Studio with the local server running
 
-## Шаги
+Python and other software are not needed — everything is inside.
 
-### 1. Скачайте установщик
+## Steps
 
-Возьмите **`LlmSpeedTray-Setup.exe`** со страницы
-[последнего релиза](https://github.com/Alex-Justphoto/LlmSpeedTray/releases/latest).
+### 1. Download the installer
 
-### 2. Запустите его
+Get **`LlmSpeedTray-Setup.exe`** from the
+[latest release](https://github.com/Alex-Justphoto/LlmSpeedTray/releases/latest).
 
-Установщик создаст рядом с собой папку `LlmSpeedTray` и распакует туда программу:
+### 2. Run it
+
+The installer creates a `LlmSpeedTray` folder next to itself and unpacks the
+program there:
 
 ```
 LlmSpeedTray\
@@ -25,62 +28,61 @@ LlmSpeedTray\
     README.en.md
 ```
 
-Ничего в систему не прописывается — ни служб, ни записей в реестр. Чтобы удалить
-программу, достаточно удалить эту папку.
+Nothing is written into the system — no services, no registry entries. To remove
+the program, just delete that folder.
 
-> **Windows SmartScreen.** Файл не подписан цифровой подписью, поэтому при первом
-> запуске может появиться предупреждение «Windows защитила ваш компьютер».
-> Нажмите **«Подробнее»** → **«Выполнить в любом случае»**.
+> **Windows SmartScreen.** The file is not code-signed, so the first launch may
+> show "Windows protected your PC". Click **More info** → **Run anyway**.
 
-### 3. Запустите программу
+### 3. Launch the program
 
-Двойной клик по `LlmSpeedTray.exe`. В трее появится значок — если LM Studio
-в этот момент генерирует, на нём сразу будет цифра скорости.
+Double-click `LlmSpeedTray.exe`. An icon appears in the tray — if LM Studio is
+generating at that moment, the speed number shows immediately.
 
-Первый запуск занимает несколько секунд: программа распаковывается во временную
-папку. Последующие запуски быстрее.
+The first launch takes a few seconds while the program unpacks into a temporary
+folder. Later launches are faster.
 
-### 4. Проверьте папку логов
+### 4. Check the log folder
 
-Правый клик по значку → **«Настройки»**. Поле «Папка серверных логов» должно
-указывать на `.lmstudio\apps\bionic\server-logs` внутри вашего профиля:
+Right-click the icon → **Settings**. The "LM Studio server log folder" field
+should point to `.lmstudio\apps\bionic\server-logs` inside your profile:
 
 ```
-C:\Users\<ваше-имя>\.lmstudio\apps\bionic\server-logs
+C:\Users\<your-name>\.lmstudio\apps\bionic\server-logs
 ```
 
-Обычно путь уже правильный — программа подставляет его автоматически под
-текущего пользователя Windows.
+The path is usually correct already — the program fills it in for the current
+Windows user automatically.
 
-## Автозапуск
+## Autostart
 
-Чтобы программа стартовала вместе с Windows:
+To start the program with Windows:
 
-1. Нажмите `Win+R`
-2. Введите `shell:startup` и нажмите Enter
-3. Скопируйте в открывшуюся папку ярлык на `LlmSpeedTray.exe`
+1. Press `Win+R`
+2. Type `shell:startup` and press Enter
+3. Copy a shortcut to `LlmSpeedTray.exe` into the folder that opens
 
-Готово — при следующем входе в систему значок появится сам.
+That's it — the icon appears on its own at the next sign-in.
 
-## Один экземпляр
+## Single instance
 
-Второй экземпляр не запустится: программа держит мьютекс, чтобы в трее
-не появлялось две иконки. Если значок уже есть, повторный запуск просто
-покажет сообщение «Программа уже запущена».
+A second instance will not start: the program holds a mutex so the tray never
+gets two icons. If the icon is already there, a second launch just shows
+"The program is already running".
 
-## Обновление
+## Updating
 
-1. Закройте программу (правый клик по значку → «Закрыть»)
-2. Скачайте новый `LlmSpeedTray-Setup.exe`
-3. Запустите его — файлы в папке `LlmSpeedTray` заменятся
+1. Close the program (right-click the icon → Quit)
+2. Download the new `LlmSpeedTray-Setup.exe`
+3. Run it — files in the `LlmSpeedTray` folder are replaced
 
-Настройки в `config.json` при этом сохранятся.
+Your settings in `config.json` are kept.
 
-## Удаление
+## Uninstalling
 
-Правый клик по значку → «Закрыть», затем удалите папку `LlmSpeedTray`.
-Если добавляли в автозапуск — удалите ярлык из `shell:startup`.
+Right-click the icon → Quit, then delete the `LlmSpeedTray` folder.
+If you added it to autostart, remove the shortcut from `shell:startup`.
 
 ---
 
-[← На главную](Home) · [Значок в трее →](Tray-Icon)
+[← Home](Home) · [Tray icon →](Tray-Icon)

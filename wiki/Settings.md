@@ -1,88 +1,89 @@
-# Настройки
+# Settings
 
-Правый клик по значку → **«Настройки»**. Левый клик по значку открывает
-то же окно сразу.
+[Русский](Settings-ru)
 
-## Поля
+Right-click the icon → **Settings**. A left click on the icon opens the same
+window straight away.
 
-### Адрес сервера LM Studio
+## Fields
 
-Например `http://127.0.0.1:1234`.
+### LM Studio server address
 
-Нужен **только** для кнопки «Проверить сервер» и галки «Проверять сервер по API».
-На показ скорости не влияет: скорость берётся из лога, а не с сервера.
+For example `http://127.0.0.1:1234`.
 
-### Папка серверных логов
+It is only used by the "Check server" button and the "Poll the server via API"
+checkbox. It does not affect the displayed speed: the speed comes from the log,
+not from the server.
 
-Откуда программа читает скорость. По умолчанию:
+### LM Studio server log folder
+
+Where the program reads the speed from. Default:
 
 ```
-C:\Users\<ваше-имя>\.lmstudio\apps\bionic\server-logs
+C:\Users\<your-name>\.lmstudio\apps\bionic\server-logs
 ```
 
-Путь подставляется автоматически под текущего пользователя Windows. Менять нужно,
-только если LM Studio хранит логи в другом месте — например, вы перенесли его
-на другой диск.
+The path is filled in automatically for the current Windows user. Change it only
+if LM Studio keeps logs elsewhere — for example, if you moved it to another disk.
 
-Если в конфиге окажется путь от другой машины (например `C:\Users\Ivan\...`),
-программа при запуске сама заменит имя пользователя на актуальное.
+If `config.json` holds a path from another machine (e.g. `C:\Users\Ivan\...`),
+the program replaces the user name with the actual one on startup.
 
-Рядом кнопка **«Обзор…»** — выбрать папку в проводнике.
+Next to the field is a **Browse…** button to pick the folder in Explorer.
 
-### Проверять сервер по API
+### Poll the server via API
 
-По умолчанию **выключено**.
+Off by default.
 
-| Состояние | Что происходит |
+| State | What happens |
 |---|---|
-| выключено | к серверу не уходит ни одного запроса (кроме нажатия «Проверить сервер») |
-| включено | раз в 5 секунд уходит `GET /api/v0/models` — запрос списка моделей, только чтение |
+| off | no requests to the server at all (except pressing "Check server") |
+| on | one `GET /api/v0/models` every 5 seconds — a model-list request, read-only |
 
-Зачем включать: в подсказке значка появляется статус сервера («на связи» / «нет
-ответа») и имя модели берётся напрямую с сервера, а не из лога.
+Why turn it on: the tray tooltip shows the server status ("online" / "no
+response") and the model name comes straight from the server instead of the log.
 
-Что при этом **не** происходит: в модель не отправляются промпты, генерация
-не запускается, видеопамять не занимается.
+What does **not** happen: no prompts are sent to the model, no generation is
+started, no VRAM is used.
 
-### Кнопка с глобусом
+### Globe button
 
-Переключение языка интерфейса. Подробнее — [Языки](Languages).
+Switches the interface language. See [Languages](Languages).
 
-## Кнопки
+## Buttons
 
-| Кнопка | Что делает |
+| Button | What it does |
 |---|---|
-| **Проверить сервер** | один запрос `GET /api/v0/models` на адрес из поля. Показывает, отвечает ли сервер и какая модель загружена |
-| **Закрыть** | сохраняет изменения и закрывает окно |
+| **Check server** | one `GET /api/v0/models` request to the address above. Shows whether the server responds and which model is loaded |
+| **Close** | saves changes and closes the window |
 
-## Автосохранение
+## Auto-save
 
-Кнопки «Сохранить» нет — настройки сохраняются сами:
+There is no "Save" button — settings save themselves:
 
-- через 0,7 секунды после правки поля
-- при уходе из поля (Tab или клик в другое место)
-- по Enter
-- при закрытии окна
+- 0.7 seconds after editing a field
+- when leaving the field (Tab or a click elsewhere)
+- on Enter
+- when the window closes
 
-Внизу на секунду появляется «Сохранено». Если указанная папка логов
-не существует, будет предупреждение: «Сохранено. Внимание: папка логов
-не существует».
+"Saved" appears at the bottom for a second. If the log folder does not exist,
+you get a warning: "Saved. Warning: the log folder does not exist".
 
-## Где хранятся настройки
+## Where settings live
 
-В файле `config.json` рядом с программой:
+In `config.json` next to the program:
 
 ```json
 {
   "server_url": "http://127.0.0.1:1234",
   "log_dir": "C:\\Users\\Alex\\.lmstudio\\apps\\bionic\\server-logs",
   "api_check": false,
-  "language": "ru"
+  "language": "en"
 }
 ```
 
-Можно править вручную — программа прочитает при следующем запуске.
+You can edit it by hand — the program reads it on the next start.
 
 ---
 
-[← Значок в трее](Tray-Icon) · [На главную](Home) · [Языки →](Languages)
+[← Tray icon](Tray-Icon) · [Home](Home) · [Languages →](Languages)
