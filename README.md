@@ -127,3 +127,7 @@ slot print_timing: id 1 | task 5490 | n_gen = 342, tg = 27.20 t/s, tg_3s = 26.00
 ```
 pyinstaller --noconfirm --onefile --noconsole --name LlmSpeedTray --icon app.ico --add-data "app.ico;." llmspeed_tray.py
 ```
+
+## Лицензия
+
+MIT — см. [LICENSE](LICENSE). Используйте, форкайте, меняйте свободно.

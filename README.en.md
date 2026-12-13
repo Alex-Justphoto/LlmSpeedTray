@@ -129,3 +129,7 @@ Rebuilding the exe — `build.cmd` (or manually):
 pyinstaller --noconfirm --onefile --noconsole --name LlmSpeedTray --icon app.ico ^
   --add-data "app.ico;." --add-data "locales;locales" --version-file version_info.txt llmspeed_tray.py
 ```
+
+## License
+
+MIT — see [LICENSE](LICENSE). Free to use, fork and modify.
