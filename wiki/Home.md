@@ -4,6 +4,10 @@
 
 **LM Studio token generation speed — right in the Windows system tray.**
 
+[![Version](https://img.shields.io/badge/version-1.0-blue)](https://github.com/Alex-Justphoto/LlmSpeedTray/releases/latest)
+[![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011-0078D6)](https://github.com/Alex-Justphoto/LlmSpeedTray/releases/latest)
+[![Languages](https://img.shields.io/badge/EN%20%C2%B7%20RU%20%C2%B7%20IT-lightgrey)](Languages)
+
 The program shows the current token generation speed as a number right on the
 system tray icon. No need to keep the LM Studio window open, switch between tabs
 or read logs — the speed is always visible, on top of any windows.
