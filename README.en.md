@@ -6,6 +6,8 @@
 
 Shows LM Studio's token generation speed in the Windows system tray.
 
+![LlmSpeedTray](docs/screenshot.png)
+
 ## How it works
 
 The speed is taken **from the server log** that LM Studio writes itself — with no
