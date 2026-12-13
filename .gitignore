@@ -11,19 +11,5 @@ config.json
 running.pid
 debug.log
 
-# Рабочие папки
-release/stage/
-release/payload.zip
-release/SfxStub.exe
-
-# Системное
-Thumbs.db
-desktop.ini
-.DS_Store
-
-# Вики: картинка живёт в релизе, а не в основном репозитории
-wiki/tray-states.png
-
-# Статья для Хабра: рабочие файлы, в репозиторий не идут
-docs/habr-*
-docs/make_habr_*.py
+# Всё, что не идёт на GitHub — лежит в _no_github/
+_no_github/
