@@ -20,3 +20,6 @@ release/SfxStub.exe
 Thumbs.db
 desktop.ini
 .DS_Store
+
+# Вики: картинка живёт в релизе, а не в основном репозитории
+wiki/tray-states.png
