@@ -1,6 +1,6 @@
 # Languages
 
-[Русский](Languages-ru)
+[Русский](Languages-ru) · [Italiano](Languages-it)
 
 The interface is translated into three languages:
 

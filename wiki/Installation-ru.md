@@ -1,6 +1,6 @@
 # Установка
 
-[English](Installation)
+[English](Installation) · [Italiano](Installation-it)
 
 ## Что нужно
 

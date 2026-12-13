@@ -1,6 +1,6 @@
 # Installation
 
-[Русский](Installation-ru)
+[Русский](Installation-ru) · [Italiano](Installation-it)
 
 ## What you need
 

@@ -1,6 +1,6 @@
 # Языки
 
-[English](Languages)
+[English](Languages) · [Italiano](Languages-it)
 
 Интерфейс переведён на три языка:
 

@@ -1,6 +1,6 @@
 # Значок в трее
 
-[English](Tray-Icon)
+[English](Tray-Icon) · [Italiano](Tray-Icon-it)
 
 Значок меняется в зависимости от того, что сейчас делает модель.
 

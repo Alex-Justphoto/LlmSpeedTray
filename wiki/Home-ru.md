@@ -1,6 +1,6 @@
 # LlmSpeedTray
 
-[English](Home)
+[English](Home) · [Italiano](Home-it)
 
 **Скорость генерации токенов LM Studio — прямо в системном трее Windows.**
 

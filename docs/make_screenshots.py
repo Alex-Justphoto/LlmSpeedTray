@@ -9,11 +9,11 @@ import os
 import sys
 import tkinter as tk
 
-sys.path.insert(0, r"C:\LM_Work_Folder\TRAY_TG_SPEED")
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import llmspeed_tray as app
 from PIL import Image, ImageDraw, ImageFilter
 
-OUT = r"C:\LM_Work_Folder\TRAY_TG_SPEED\docs"
+OUT = os.path.dirname(os.path.abspath(__file__))
 os.makedirs(OUT, exist_ok=True)
 
 user32 = ctypes.windll.user32
@@ -72,6 +72,7 @@ def tray_strip(lang="en"):
     labels = {
         "en": ["generating", "prompt processing", "idle", "log not found"],
         "ru": ["генерация", "обработка", "простой", "лог не найден"],
+        "it": ["generazione", "elaborazione prompt", "inattivo", "log non trovato"],
     }[lang]
     states = [("gen", "42", labels[0]), ("pp", "pp", labels[1]),
               ("idle", "–", labels[2]), ("off", "–", labels[3])]
@@ -144,3 +145,8 @@ strip_ru = tray_strip("ru")
 strip_ru_path = os.path.join(OUT, "tray-states-ru.png")
 strip_ru.save(strip_ru_path, "PNG", optimize=True)
 print("полоса RU:", strip_ru_path, "%.0f КБ" % (os.path.getsize(strip_ru_path) / 1024))
+
+strip_it = tray_strip("it")
+strip_it_path = os.path.join(OUT, "tray-states-it.png")
+strip_it.save(strip_it_path, "PNG", optimize=True)
+print("полоса IT:", strip_it_path, "%.0f КБ" % (os.path.getsize(strip_it_path) / 1024))

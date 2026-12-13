@@ -1,6 +1,6 @@
 # Решение проблем
 
-[English](Troubleshooting)
+[English](Troubleshooting) · [Italiano](Troubleshooting-it)
 
 ## На значке «–», цифры нет
 

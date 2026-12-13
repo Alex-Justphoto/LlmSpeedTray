@@ -1,6 +1,6 @@
 # Settings
 
-[Русский](Settings-ru)
+[Русский](Settings-ru) · [Italiano](Settings-it)
 
 Right-click the icon → **Settings**. A left click on the icon opens the same
 window straight away.

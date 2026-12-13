@@ -1,6 +1,6 @@
 # Tray icon
 
-[Русский](Tray-Icon-ru)
+[Русский](Tray-Icon-ru) · [Italiano](Tray-Icon-it)
 
 The icon changes depending on what the model is doing.
 

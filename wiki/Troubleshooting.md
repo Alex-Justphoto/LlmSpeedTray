@@ -1,6 +1,6 @@
 # Troubleshooting
 
-[Русский](Troubleshooting-ru)
+[Русский](Troubleshooting-ru) · [Italiano](Troubleshooting-it)
 
 ## The icon shows "–", no number
 

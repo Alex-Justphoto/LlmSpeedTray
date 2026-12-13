@@ -1,6 +1,6 @@
 # LlmSpeedTray
 
-[Русский](Home-ru)
+[Русский](Home-ru) · [Italiano](Home-it)
 
 **LM Studio token generation speed — right in the Windows system tray.**
 
